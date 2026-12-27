@@ -115,56 +115,56 @@ dependencies = [
 ]
 
 [[package]]
-name = "smooth-compose"
+name = "PIP-compose"
 version = "0.6.0"
 dependencies = [
- "smooth-motion",
- "smooth-shapes",
+ "PIP-motion",
+ "PIP-shapes",
  "windows",
  "windows-core",
  "windows-numerics",
 ]
 
 [[package]]
-name = "smooth-core"
+name = "PIP-core"
 version = "0.6.0"
 dependencies = [
  "serde",
  "serde_json",
- "smooth-shapes",
+ "PIP-shapes",
  "toml 0.9.12+spec-1.1.0",
 ]
 
 [[package]]
-name = "smooth-motion"
+name = "PIP-motion"
 version = "0.6.0"
 
 [[package]]
-name = "smooth-platform"
+name = "PIP-platform"
 version = "0.6.0"
 dependencies = [
- "smooth-core",
+ "PIP-core",
  "windows",
  "windows-collections",
  "windows-core",
 ]
 
 [[package]]
-name = "smooth-shapes"
+name = "PIP-shapes"
 version = "0.6.0"
 dependencies = [
  "serde",
 ]
 
 [[package]]
-name = "smooth-shell"
+name = "PIP-shell"
 version = "0.6.0"
 dependencies = [
  "serde_json",
- "smooth-compose",
- "smooth-core",
- "smooth-motion",
- "smooth-platform",
+ "PIP-compose",
+ "PIP-core",
+ "PIP-motion",
+ "PIP-platform",
  "windows",
  "windows-core",
  "windows-numerics",
