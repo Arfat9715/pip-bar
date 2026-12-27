@@ -55,13 +55,7 @@ Download PipBar.exe and double-click it. Use --try to preview it beside the Wind
 ### Is PIP BAR free and open source?
 Yes. PIP BAR is free and open source under the GPL-3.0 license.
 
-## Credits
 
-PIP BAR is a fork of [fursonek/smooth](https://github.com/fursonek/smooth). Thanks to the original author and contributors.
-
-## License
-
-Licensed under the [GNU General Public License v3.0 (GPL-3.0)](https://www.gnu.org/licenses/gpl-3.0.en.html).
 
 ---
 
