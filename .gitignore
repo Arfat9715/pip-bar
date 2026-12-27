@@ -1,0 +1,8 @@
+/target/
+*.pdb
+/out/
+*.exe
+*.zip
+*.log
+crash.txt
+.DS_Store
