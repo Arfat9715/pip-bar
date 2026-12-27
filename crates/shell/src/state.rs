@@ -1,19 +1,19 @@
 //! Everything the interface can show, and everything it can ask for.
-use smooth_compose::Bitmap;
-use smooth_core::agents::{Agent, Phase};
-use smooth_core::color::{Color, Palette};
-use smooth_core::config::{Agents, AppsOn, Config, Island};
-use smooth_core::date::{minutes, Date};
-use smooth_core::edit::TextBox;
-use smooth_core::feeds::{Town, Weather};
-use smooth_core::ics::Event;
-use smooth_core::release::{Release, Version};
-use smooth_core::stash::{Sort, Stash};
-use smooth_core::store::{OwnEvent, ScreenTime, Todo};
-use smooth_core::tasks::Task;
-use smooth_core::usage::Plan;
-use smooth_platform as os;
-use smooth_platform::image::Pixels;
+use PIP_compose::Bitmap;
+use PIP_core::agents::{Agent, Phase};
+use PIP_core::color::{Color, Palette};
+use PIP_core::config::{Agents, AppsOn, Config, Island};
+use PIP_core::date::{minutes, Date};
+use PIP_core::edit::TextBox;
+use PIP_core::feeds::{Town, Weather};
+use PIP_core::ics::Event;
+use PIP_core::release::{Release, Version};
+use PIP_core::stash::{Sort, Stash};
+use PIP_core::store::{OwnEvent, ScreenTime, Todo};
+use PIP_core::tasks::Task;
+use PIP_core::usage::Plan;
+use PIP_platform as os;
+use PIP_platform::image::Pixels;
 use std::cell::RefCell;
 use std::collections::{BTreeMap, HashMap, HashSet, VecDeque};
 use std::rc::Rc;
@@ -380,7 +380,7 @@ pub struct State {
     pub order: Vec<String>,
     pub taskbar_pins: Vec<String>,
     /// The same pins as Windows keeps them.
-    pub shortcuts: Vec<smooth_core::tasks::Shortcut>,
+    pub shortcuts: Vec<PIP_core::tasks::Shortcut>,
     pub icons: RefCell<HashMap<String, Option<Rc<Bitmap>>>>,
     pub wanted: RefCell<HashSet<String>>,
 
@@ -453,7 +453,7 @@ pub struct State {
 
 impl State {
     pub fn new(cfg: Config, look: os::util::SystemLook) -> State {
-        let accent = smooth_core::color::rgb(0x7aa2f7);
+        let accent = PIP_core::color::rgb(0x7aa2f7);
         let now = os::util::local_now();
         State {
             pal: Palette::new(true, accent, cfg.look.tint),
@@ -536,7 +536,7 @@ impl State {
         Date::of(self.now)
     }
     pub fn h24(&self) -> bool {
-        use smooth_core::config::Clock;
+        use PIP_core::config::Clock;
         match self.cfg.general.clock {
             Clock::Auto => self.look.h24,
             Clock::H24 => true,
@@ -544,7 +544,7 @@ impl State {
         }
     }
     pub fn clock(&self, minutes: i64) -> String {
-        smooth_core::date::clock(minutes, self.h24())
+        PIP_core::date::clock(minutes, self.h24())
     }
     pub fn draft(&self, f: Field) -> &str {
         self.drafts.get(&f).map_or("", |t| t.text.as_str())
@@ -595,7 +595,7 @@ impl State {
         if !self.own_only(monitor) {
             return self.tasks.clone();
         }
-        smooth_core::tasks::only(&self.tasks, monitor == self.main, |h| self.wins.iter().any(|w| w.hwnd == h && w.monitor == monitor))
+        PIP_core::tasks::only(&self.tasks, monitor == self.main, |h| self.wins.iter().any(|w| w.hwnd == h && w.monitor == monitor))
     }
     /// The windows an app button of that screen stands for, front to back. If they are all elsewhere, those.
     pub fn windows_on(&self, id: &str, monitor: isize) -> Vec<&os::wins::Win> {
