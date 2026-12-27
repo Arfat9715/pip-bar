@@ -1,4 +1,5 @@
 # PIP BAR — Liquid Glass Windows 11 Taskbar Replacement
+![PIP BAR demo](docs/images/pipbar-demo.gif)
 
 **PIP BAR is a modern Liquid Glass taskbar replacement for Windows 11, written in Rust.** It replaces the standard Windows taskbar with elegant floating glass islands, bringing a clean, dock-like experience to your Windows desktop — with a Start menu, Alt+Tab switcher, quick settings, live window previews, media controls, and live system stats built in.
 
