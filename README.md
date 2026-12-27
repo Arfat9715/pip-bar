@@ -53,7 +53,7 @@ PIP BAR is an open-source Liquid Glass taskbar replacement for Windows 11, writt
 Download PipBar.exe and double-click it. Use --try to preview it beside the Windows taskbar, and --restore to bring the original Windows taskbar back.
 
 ### Is PIP BAR free and open source?
-Yes. PIP BAR is free and open source under the GPL-3.0 license.
+Yes. PIP BAR is free and open source under the MIT license.
 
 
 
