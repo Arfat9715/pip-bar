@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" role="img" aria-label="PIP BAR demo: floating glass islands, Start menu, media pill and quick settings">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b1026"/><stop offset=".55" stop-color="#123a7a"/><stop offset="1" stop-color="#7c2d12"/></linearGradient>
+<linearGradient id="glass" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff" stop-opacity=".28"/><stop offset="1" stop-color="#ffffff" stop-opacity=".10"/></linearGradient>
+</defs>
+<style>
+text{font-family:system-ui,-apple-system,'Segoe UI',sans-serif}
+.scene{opacity:0;animation:scene 12s infinite}
+.s2{animation-delay:3s}.s3{animation-delay:6s}.s4{animation-delay:9s}
+@keyframes scene{0%{opacity:0;transform:translateY(18px)}4%{opacity:1;transform:none}22%{opacity:1}27%,100%{opacity:0;transform:translateY(-10px)}}
+.bar{animation:float 3s ease-in-out infinite alternate}
+@keyframes float{from{transform:translateY(0)}to{transform:translateY(-5px)}}
+.eq{transform-origin:bottom;animation:eq .7s ease-in-out infinite alternate}
+@keyframes eq{from{transform:scaleY(.35)}to{transform:scaleY(1)}}
+</style>
+<rect width="1280" height="720" fill="url(#bg)"/>
+<circle cx="1050" cy="120" r="260" fill="#2ea6ff" opacity=".25"/><circle cx="180" cy="620" r="300" fill="#f97316" opacity=".22"/>
+<g fill="#fff"><text x="64" y="104" font-size="58" font-weight="800">PIP BAR</text>
+<text x="66" y="146" font-size="25" fill="#dbeafe">Liquid Glass taskbar for Windows 11</text></g>
+<!-- scene 1 start -->
+<g class="scene s1"><rect x="390" y="210" width="500" height="360" rx="28" fill="url(#glass)" stroke="#ffffff55"/>
+<text x="430" y="268" font-size="30" font-weight="700" fill="#fff">Start</text>
+<g fill="#ffffffcc"><rect x="430" y="300" width="420" height="42" rx="21" fill="#0b102655"/><text x="455" y="328" font-size="20" fill="#e5e7eb">Search apps, files, settings</text></g>
+<g><circle cx="470" cy="410" r="30" fill="#2ea6ff"/><circle cx="570" cy="410" r="30" fill="#f97316"/><circle cx="670" cy="410" r="30" fill="#22c55e"/><circle cx="770" cy="410" r="30" fill="#a855f7"/>
+<circle cx="470" cy="500" r="30" fill="#eab308"/><circle cx="570" cy="500" r="30" fill="#ec4899"/><circle cx="670" cy="500" r="30" fill="#06b6d4"/><circle cx="770" cy="500" r="30" fill="#f43f5e"/></g></g>
+<!-- scene 2 media -->
+<g class="scene s2"><rect x="340" y="300" width="600" height="170" rx="85" fill="url(#glass)" stroke="#ffffff55"/>
+<circle cx="440" cy="385" r="52" fill="#f97316"/><path d="M425 360 L470 385 L425 410 Z" fill="#fff"/>
+<text x="525" y="372" font-size="30" font-weight="700" fill="#fff">Now playing</text>
+<text x="525" y="410" font-size="22" fill="#dbeafe">Media controls in the pill</text>
+<g fill="#fff"><rect class="eq" x="820" y="370" width="10" height="44" rx="5"/><rect class="eq" x="842" y="356" width="10" height="58" rx="5" style="animation-delay:.15s"/><rect class="eq" x="864" y="378" width="10" height="36" rx="5" style="animation-delay:.3s"/></g></g>
+<!-- scene 3 quick settings -->
+<g class="scene s3"><rect x="700" y="190" width="420" height="380" rx="28" fill="url(#glass)" stroke="#ffffff55"/>
+<text x="740" y="248" font-size="30" font-weight="700" fill="#fff">Quick settings</text>
+<g font-size="22" fill="#fff"><rect x="740" y="285" width="160" height="76" rx="20" fill="#0067c0"/><text x="765" y="332">Wi-Fi</text>
+<rect x="920" y="285" width="160" height="76" rx="20" fill="#ffffff33"/><text x="940" y="332">Bluetooth</text>
+<rect x="740" y="385" width="160" height="76" rx="20" fill="#ffffff33"/><text x="765" y="432">Night light</text>
+<rect x="920" y="385" width="160" height="76" rx="20" fill="#f97316"/><text x="950" y="432">Focus</text></g>
+<rect x="740" y="500" width="340" height="12" rx="6" fill="#ffffff44"/><rect x="740" y="500" width="230" height="12" rx="6" fill="#fff"/></g>
+<!-- scene 4 previews -->
+<g class="scene s4"><g><rect x="250" y="240" width="340" height="220" rx="22" fill="#111827dd" stroke="#ffffff55"/><rect x="275" y="270" width="290" height="24" rx="12" fill="#2ea6ff"/><rect x="275" y="320" width="220" height="18" rx="9" fill="#ffffff66"/><rect x="275" y="355" width="260" height="18" rx="9" fill="#ffffff44"/></g>
+<g><rect x="690" y="240" width="340" height="220" rx="22" fill="#111827dd" stroke="#ffffff55"/><circle cx="860" cy="340" r="58" fill="#f97316"/><path d="M842 312 L892 340 L842 368 Z" fill="#fff"/></g>
+<text x="440" y="530" font-size="28" font-weight="700" fill="#fff">Live window previews</text></g>
+<!-- bar -->
+<g class="bar"><rect x="300" y="612" width="680" height="72" rx="36" fill="url(#glass)" stroke="#ffffff66"/>
+<circle cx="365" cy="648" r="24" fill="#0067c0"/><text x="352" y="658" font-size="24" font-weight="800" fill="#fff">P</text>
+<circle cx="445" cy="648" r="22" fill="#2ea6ff"/><circle cx="515" cy="648" r="22" fill="#f97316"/><circle cx="585" cy="648" r="22" fill="#22c55e"/><circle cx="655" cy="648" r="22" fill="#a855f7"/>
+<rect x="720" y="626" width="210" height="44" rx="22" fill="#0b102666"/><text x="748" y="655" font-size="21" fill="#fff">9:41  ·  82%</text></g>
+</svg>
