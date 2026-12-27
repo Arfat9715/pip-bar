@@ -1,5 +1,5 @@
 [package]
-name = "smooth-shell"
+name = "PIP-shell"
 description = "A shell for Windows 11: a floating bar of glass islands and a pill that turns into whatever you need"
 version.workspace = true
 edition.workspace = true
@@ -12,10 +12,10 @@ name = "PipBar"
 path = "src/main.rs"
 
 [dependencies]
-smooth-core.workspace = true
-smooth-motion.workspace = true
-smooth-compose.workspace = true
-smooth-platform.workspace = true
+PIP-core.workspace = true
+PIP-motion.workspace = true
+PIP-compose.workspace = true
+PIP-platform.workspace = true
 serde_json.workspace = true
 windows.workspace = true
 windows-core.workspace = true
